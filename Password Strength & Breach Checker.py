@@ -33,7 +33,7 @@ YELLOW = "#e0c341"
 
 
 # ---------------------------------------------------------------------------
-# Core logic (unchanged from the CLI version)
+# Local strength scoring (no network required)
 # ---------------------------------------------------------------------------
 
 def calculate_entropy(password: str) -> float:
